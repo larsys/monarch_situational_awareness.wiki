@@ -2,7 +2,7 @@ Since the SAM interface is service-based, that means that from within your code 
 
 [Example 1: Creating an SA Reader explicitly in Python](https://github.com/larsys/monarch_situational_awareness/wiki/Example-1:-Creating-an-SA-Reader-explicitly-in-Python)
 
-[Example 2: Creating an SA Reader explicitly in C\+\+](https://github.com/larsys/monarch_situational_awareness/wiki/Example-2:-Creating-an-SA-Reader-explicitly-in-C--)
+[Example 2: Creating an SA Reader explicitly in C\+\+](https://github.com/larsys/monarch_situational_awareness/wiki/Example-2:-Creating-an-SA-Reader-explicitly-in-CPP)
 
 The creation of Writers is analogous, since the service request and response types are equivalent (you should advertise to the response topic instead of subscribing to it).
 
