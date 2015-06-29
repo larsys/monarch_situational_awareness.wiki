@@ -1,0 +1,1 @@
+SAM was developed in the MOnarCH FP-7 project - check out http://monarch-fp7.eu/
